@@ -5,5 +5,4 @@
 I design and verify CMOS circuits across schematics and physical layout, with hands-on work in amplifiers, PLLs, bandgap references, SRAM arrays, frequency dividers, and analog layout techniques.
 
 How to reach me
-www.linkedin.com/in/vishal-sanjay-raju
-
+[Vishal Sanjay Raju](https://www.linkedin.com/in/vishal-sanjay-raju)
